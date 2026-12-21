@@ -1,1 +1,1 @@
-scripts/lesson_025.json
+scripts/lesson_026.json
